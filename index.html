@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EV Motors</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<div class="logo-area">
+<img src="logo.png" alt="EV Motors Logo">
+<span>EV Motors</span>
+</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#">Home</a></li>
+<li><a href="#vehicles">Vehicles</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#technology">Technology</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="auth-buttons">
+<a href="login.html" class="btn-login">Login</a>
+<a href="signup.html" class="btn-signup">Sign Up</a>
+</div>
+
+<div class="menu-toggle" id="menuToggle">
+☰
+</div>
+
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+
+  <!-- Full Background Image -->
+  <div class="hero-bg">
+    <img src="hero img.png" alt="Electric Vehicles">
+  </div>
+
+  <!-- Text Overlay -->
+  <div class="hero-content">
+    <h1>Drive the Future</h1>
+    <p>Experience next-generation electric mobility with EV Motors.</p>
+    <div class="hero-buttons">
+      <a href="#vehicles" class="btn-explore">Explore Vehicles</a>
+      <a href="#services" class="btn-service">Book Service</a>
+    </div>
+  </div>
+
+</section>
+
+
+
+<!-- VEHICLES -->
+
+<section class="vehicles" id="vehicles">
+
+<h2 class="section-title">Our Electric Vehicles</h2>
+
+<div class="vehicle-grid">
+
+<div class="vehicle-card" onclick="showVehicle('car')">
+<img src="car img.png" alt="Electric Car">
+<h3>Electric Car</h3>
+<p>Smart urban electric mobility with long range battery.</p>
+</div>
+
+<div class="vehicle-card" onclick="showVehicle('bike')">
+<img src="bike img.png" alt="Electric Bike">
+<h3>Electric Bike</h3>
+<p>Fast, lightweight and eco friendly ride.</p>
+</div>
+
+<div class="vehicle-card"  onclick="showVehicle('auto')">
+<img src="auto img.png" alt="Electric Auto">
+<h3>Electric Auto</h3>
+<p>Reliable commercial electric transport solution.</p>
+</div>
+
+</div>
+<div class="vehicle-popup" id="vehiclePopup">
+
+<div class="popup-content">
+
+<span class="close-popup" onclick="closePopup()">×</span>
+
+<h2 id="vehicleName"></h2>
+
+<p id="vehicleFeatures"></p>
+
+<p id="vehicleBattery"></p>
+
+<p id="vehiclePrice"></p>
+
+<button class="primary-btn" onclick="goToTestRide()">Book Test Ride</button>
+
+</div>
+
+</div>
+
+
+<div class="form-box">
+
+<h3>Book Test Drive</h3>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<select id="vehicleSelect">
+<option value="">Select Vehicle</option>
+<option value="car">Electric Car</option>
+<option value="bike">Electric Bike</option>
+<option value="auto">Electric Auto</option>
+</select>
+
+<button class="primary-btn">Submit</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<h2 class="section-title">EV Servicing</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+<img src="battery.png">
+<h3>Battery Maintenance</h3>
+</div>
+
+<div class="service-card">
+<img src="general.png">
+<h3>General EV Service</h3>
+</div>
+
+<div class="service-card">
+<img src="spare parts.png">
+<h3>Spare Parts Replacement</h3>
+</div>
+
+<div class="service-card">
+<img src="charging.png">
+<h3>Charging Station Support</h3>
+</div>
+
+</div>
+
+
+<div class="form-box">
+
+<h3>Book Service</h3>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Vehicle Model">
+<div class="form-group">
+    
+    <select id="service" name="service" required>
+        <option value="">Select a Service</option>
+        <option value="battery">Battery Maintenance</option>
+        <option value="general">General EV Service</option>
+        <option value="spare">Spare Parts Replacement</option>
+        <option value="charging">Charging Station Support</option>
+    </select>
+</div>
+
+<button class="primary-btn">Book Service</button>
+
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- TECHNOLOGY -->
+
+<section class="technology" id="technology">
+
+<h2 class="section-title">Advanced EV Technology</h2>
+
+<div class="tech-grid">
+
+<div class="tech-card">
+<h3>Smart Battery</h3>
+<p>High performance lithium battery technology.</p>
+</div>
+
+<div class="tech-card">
+<h3>Fast Charging</h3>
+<p>Quick charging system for minimal downtime.</p>
+</div>
+
+<div class="tech-card">
+<h3>AI Diagnostics</h3>
+<p>Smart monitoring for vehicle performance.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer id="contact">
+
+<p>© 2026 EV Motors. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
